@@ -1,0 +1,10 @@
+body {
+	font-family: "Trebuchet MS", "Verdana", sans-serif;
+	color: #cc0099;
+	background-color: #99ccff;
+}
+
+a { color: #FF4F4F; }
+h1, h2 { color: #0066FF; }
+h1 { font-size: 40pt; }
+strong { color: #660066; }
